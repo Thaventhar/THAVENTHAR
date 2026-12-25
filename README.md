@@ -1,16 +1,31 @@
-## Hi there 👋
+Hello, I'm Thaventhar! 👋
 
-<!--
-**Thaventhar/THAVENTHAR** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Integrated M.Tech Computer Science Engineering Student
 
-Here are some ideas to get you started:
+💻 Aspiring Software Developer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+About Me
+
+- 🌱 Currently learning C Programming.
+- 🚀 Interested in Software Development and Artificial Intelligence.
+- 🎯 Building my programming skills step by step.
+- 📚 Exploring new technologies and solving problems.
+
+Technical Skills
+
+- C Programming (Learning)
+- C++ (Future Goal)
+- Python (Future Goal)
+- Git & GitHub (Learning)
+
+Goals
+
+- Build real-world projects.
+- Improve problem-solving skills.
+- Become a professional software developer.
+
+Connect With Me
+
+- GitHub: My coding journey starts here!
+
+⭐ Thanks for visiting my profile!
